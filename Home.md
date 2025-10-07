@@ -1,4 +1,13 @@
 Welcome to the CDDA-password-library wiki!
+
+# Project Wiki 
+## Design (jump to sections) 
+- [User Stories & Acceptance](./Design#user-stories--acceptance) 
+- [Architecture & Components](./Design#architecture--components) 
+- [Data & Content](./Design#data--content) 
+- [Risks & Constraints](./Design#risks--constraints) 
+## Proposal 
+- Placeholder (Week 6) 
 # Design 
 ## User Stories & Acceptance 
 User stoires: EPIC: Have a website/add on that is a library of saved logins, either from websites, to emails, or anything else you might need to save.
