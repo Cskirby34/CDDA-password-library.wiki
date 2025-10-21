@@ -44,3 +44,23 @@ All passwords are stored securely
 <##Data content Approach: HTML Explain Why: We have some members that are experienced with HTML and have created a website like this before. Preferred technologies/tools (if any): Visual Studio Code> 
 ## Risks & Constraints 
 ## Content - - ## Decisions (if any) - — owner, date ## Next Steps - [ ] (owner, due date) - [ ] (owner, due date) 
+
+# channel
+We will use microsoft teams to communicate.
+
+# Responds Time
+The responds time is tweleve hours for team member to respond
+
+# Meeting etiquette
+Be poilite and resspectful to each other during meetings. no rude behgavior is tolerated.
+
+# PR (Pull Request) tone
+It must straigth to the point and poilite. Must be constrictive criticism only.
+
+# design improvements
+# Key Idea 1
+find a way to improve quailty of life for users (easier time finding passwrd as example)
+# Key Idea 2
+possiblely add crossplatfrom if possible
+# Key Idea 3
+possible add ways to update password if user need to change
