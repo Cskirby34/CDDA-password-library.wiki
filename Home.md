@@ -46,21 +46,21 @@ All passwords are stored securely
 ## Content - - ## Decisions (if any) - — owner, date ## Next Steps - [ ] (owner, due date) - [ ] (owner, due date) 
 
 # channel
-We will use microsoft teams to communicate.
+We will use Microsoft teams to communicate.
 
 # Responds Time
-The responds time is tweleve hours for team member to respond
+The responds time is twelve hours for team member to respond
 
 # Meeting etiquette
-Be poilite and resspectful to each other during meetings. no rude behgavior is tolerated.
+Be polite and respectful to each other during meetings. no rude behavior is tolerated.
 
 # PR (Pull Request) tone
-It must straigth to the point and poilite. Must be constrictive criticism only.
+It must straight to the point and polite. Must be constrictive criticism only.
 
 # design improvements
 # Key Idea 1
-find a way to improve quailty of life for users (easier time finding passwrd as example)
+find a way to improve quality of life for users (easier time finding password as example)
 # Key Idea 2
-possiblely add crossplatfrom if possible
+possible add cross platform if possible
 # Key Idea 3
 possible add ways to update password if user need to change
