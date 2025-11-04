@@ -2,13 +2,15 @@ Welcome to the CDDA-password-library wiki!
 
 # Project Wiki 
 ## Design (jump to sections) 
-- [User Stories & Acceptance](./design#user-stories--acceptance) 
+- [User Stories & Acceptance](./Design#user-stories--acceptance) 
 - [Architecture & Components](./Design#architecture--components) 
 - [Data & Content](./Design#data--content) 
 - [Risks & Constraints](./Design#risks--constraints) 
 ## Proposal 
-- Placeholder (Week 6) 
-# Design 
+- Placeholder (Week 6)
+ 
+# Design
+ 
 ## User Stories & Acceptance 
 User stories: EPIC: Have a website/add on that is a library of saved logins, either from websites, to emails, or anything else you might need to save.
 
@@ -17,6 +19,7 @@ Here are some user stories that may use our password library
 As a Millionaire, I want to be able to securely store my passwords, so I know that it’s safe from hackers
 
 As a business owner, I want to have all of my employees logins, so I can easily complete admin tasks.
+
 ## Architecture & Components 
 Overview
 
@@ -40,8 +43,10 @@ User login and signup
 Add and view saved passwords
 
 All passwords are stored securely 
+
 ## Data & Content 
 <##Data content Approach: HTML Explain Why: We have some members that are experienced with HTML and have created a website like this before. Preferred technologies/tools (if any): Visual Studio Code> 
+
 ## Risks & Constraints 
 ## Content - - ## Decisions (if any) - — owner, date ## Next Steps - [ ] (owner, due date) - [ ] (owner, due date) 
 
