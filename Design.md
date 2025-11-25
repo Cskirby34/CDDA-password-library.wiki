@@ -25,7 +25,7 @@ Backend:
 Database:
 - Stores user info and encrypted passwords.
 
-Features:
+## Features:
 
 - User login and signup
 
