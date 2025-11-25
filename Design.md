@@ -37,4 +37,17 @@ All passwords are stored securely
 <##Data content Approach: HTML Explain Why: We have some members that are experienced with HTML and have created a website like this before. Preferred technologies/tools (if any): Visual Studio Code> 
 
 ## Risks & Constraints 
-## Content - - ## Decisions (if any) - — owner, date ## Next Steps - [ ] (owner, due date) - [ ] (owner, due date) 
+
+## Context 
+<this is to discuss any risk or constraints in the project.>
+  
+## Content 
+- <Bullets or tables as required by your section> 
+- <Add links/screenshots if helpful>
+
+## Decisions (if any) 
+- <Decision> — owner, date
+ 
+## Next Steps 
+- [ ] <Action 1> (owner, due date) 
+- [ ] <Action 2> (owner, due date) 
