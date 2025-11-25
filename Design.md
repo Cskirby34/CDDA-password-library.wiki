@@ -49,5 +49,5 @@ We may be unable to find a way to make so that when entering a website, the pass
 - <Decision> — owner, date
  
 ## Next Steps 
-- [ ] <Action 1> (owner, due date) 
+- [ ] Daren will do the coding for the library as he is the one most familiar with GitHub and did these before. (Daren, Nov. 30) 
 - [ ] <Action 2> (owner, due date) 
