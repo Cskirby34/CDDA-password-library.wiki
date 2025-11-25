@@ -33,7 +33,7 @@ Add and view saved passwords
 
 All passwords are stored securely 
 
-## Data & Content 
+# Data & Content 
 ## Data content Approach: 
 HTML is being used for this project. 
 
@@ -43,18 +43,18 @@ We have some members that are experienced with HTML and have created a website l
 # Preferred technologies/tools (if any): 
 Visual Studio Code.
 
-## Risks & Constraints 
+# Risks & Constraints 
 
-# Context 
+## Context 
 We may be unable to find a way to make so that when entering a website, the password library will be pull one with the username and password required. another this to consider is a possible chance one member of the group may have to do the coding for the library. The reason why is because, all other members didn't start using GitHub until start this class.
   
-# Content 
+## Content 
 - <Bullets or tables as required by your section> 
 - <Add links/screenshots if helpful>
 
-# Decisions (if any) 
+## Decisions (if any) 
 - <Decision> — owner, date
  
-# Next Steps 
+## Next Steps 
 - [ ] Daren will do the coding for the library as he is the one most familiar with GitHub and did these before. (Daren, Nov. 30) 
 - [ ] <Action 2> (owner, due date) 
