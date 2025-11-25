@@ -9,20 +9,20 @@ As a Millionaire, I want to be able to securely store my passwords, so I know th
 
 As a business owner, I want to have all of my employees logins, so I can easily complete admin tasks.
 
-## Architecture & Components 
+# Architecture & Components 
 Overview
 
 -This project is a simple password manager. It lets users save and view passwords securely.
 
-# Main Parts:
+## Main Parts:
 
-- Frontend
+Frontend:
 - The part users see and click on. It’s a simple web page or app.
 
-- Backend
+Backend:
 - Handles the logic, like saving and getting passwords. It talks to the database.
 
-- Database
+Database:
 - Stores user info and encrypted passwords.
 
 Features
