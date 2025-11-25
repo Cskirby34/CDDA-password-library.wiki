@@ -39,7 +39,7 @@ All passwords are stored securely
 ## Risks & Constraints 
 
 ## Context 
-<this is to discuss any risk or constraints in the project.>
+We may be unable to find a way to make so that when entering a website, the password library will be pull one with the username and password required. another this to consider is a possible chance one member of the group may have to do the coding for the library. The reason why is because, all other members didn't start using GitHub until start this class.
   
 ## Content 
 - <Bullets or tables as required by your section> 
