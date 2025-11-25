@@ -34,7 +34,9 @@ Add and view saved passwords
 All passwords are stored securely 
 
 ## Data & Content 
-<##Data content Approach: HTML Explain Why: We have some members that are experienced with HTML and have created a website like this before. Preferred technologies/tools (if any): Visual Studio Code> 
+##Data content Approach: HTML 
+Explain Why: We have some members that are experienced with HTML and have created a website like this before. 
+Preferred technologies/tools (if any): Visual Studio Code.
 
 ## Risks & Constraints 
 
