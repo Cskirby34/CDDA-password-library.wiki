@@ -25,13 +25,13 @@ Backend:
 Database:
 - Stores user info and encrypted passwords.
 
-Features
+Features:
 
-User login and signup
+- User login and signup
 
-Add and view saved passwords
+- Add and view saved passwords
 
-All passwords are stored securely 
+- All passwords are stored securely 
 
 # Data & Content 
 ## Data content Approach: 
