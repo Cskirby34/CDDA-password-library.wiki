@@ -28,3 +28,5 @@ find a way to improve quality of life for users (easier time finding password as
 possible add cross platform if possible
 # Key Idea 3
 possible add ways to update password if user need to change
+
+#Guide
