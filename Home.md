@@ -30,3 +30,4 @@ possible add cross platform if possible
 possible add ways to update password if user need to change
 
 #Guide
+- [How to use the password manage](.guide#how-to-make-password-vault)
