@@ -29,5 +29,5 @@ possible add cross platform if possible
 # Key Idea 3
 possible add ways to update password if user need to change
 
-#Guide
+# Guide
 - [How to use the password manage](.guide#how-to-make-password-vault)
